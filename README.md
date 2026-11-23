@@ -15,6 +15,10 @@ Today I'm a software engineer on **OPERA**, **F2AI**'s on-premises enterprise AI
 ![ICPC](https://img.shields.io/badge/ICPC-Silver_Medalist-C0C0C0?style=flat-square)
 ![Award](https://img.shields.io/badge/SBRC_2026-Best_Artifact-FFD700?style=flat-square)
 
+### ✍️ Writing on Overleaf
+
+[![Overleaf contributions in the last year](https://kapelinski-overleaf.github.io/overleaf-contributions.svg)](https://kapelinski-overleaf.github.io/)
+
 ### 💼 Experience
 
 - **Software Engineer, AI Platform @ [F2AI](https://f2ai.com.br) (F2IT), Oct 2026 to present:** back-end engineer on OPERA, a platform that runs LLMs in production for regulated organizations (one API gateway for self-hosted and cloud models, with routing, governance, compliance, cost tracking and auditing), across its Python AI runtime and its Kubernetes infrastructure. Part of the platform's high-availability re-architecture for on-premises clusters: consolidated the RAG vector search and the runtime's data into the main database, and rebuilt distributed task processing (Celery, RabbitMQ) with event-driven autoscaling (KEDA). I own changes from design to deploy (code, tests, CI quality gates, Kubernetes manifests, staging) through GitHub pull requests with peer review.
