@@ -3,16 +3,16 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-kapelinski.dev-2E7D32?style=flat-square&logo=googlemaps&logoColor=white)](https://kapelinski.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristhiankapelinski/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CristhianKapelinski)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cristhianavila.aluno@unipampa.edu.br)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cristhian@kapelinski.dev)
 [![Lattes](https://img.shields.io/badge/Lattes-005A9C?style=flat-square)](http://lattes.cnpq.br/0100277568164430)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Kapelinsky)
 
-**Computer Science senior (GPA 9.26/10) · Software engineer on F2AI's OPERA AI platform · Python back-end and applied AI/security researcher.**
+**B.Sc. in Computer Science (GPA 9.31/10) · Software/AI engineer on F2AI's OPERA AI platform · Python back-end and applied AI/security researcher.**
 
-Today I'm a software engineer on **OPERA**, **F2AI**'s on-premises enterprise AI platform. I build secure, high-throughput back-end systems and do applied AI and security research: data pipelines, LLM/SLM systems, and statistical modeling for **Petrobras** (with CeMEAI/USP), **RNP**, and **ITA**, plus current **adversarial-AI security** research at **Poli-USP/LARC** (Bradesco project). 20 accepted peer-reviewed publications (12 first-author), including **BRACIS 2026** (Springer LNCS) and the **SBRC 2026 Best Artifact Award**, plus 1 short course at SBSeg 2026. ICPC Silver Medalist. 7,600+ GitHub contributions in the past year. Most of my papers ship with a public reproducibility artifact.
+Today I'm a software/AI engineer on **OPERA**, **F2AI**'s on-premises enterprise AI platform. I build secure, high-throughput back-end systems and do applied AI and security research: data pipelines, LLM/SLM systems, and statistical modeling for **Petrobras** (with CeMEAI/USP), **RNP**, and **ITA**, plus current **adversarial-AI security** research at **Poli-USP/LARC** (Bradesco project). 20 accepted peer-reviewed publications (12 first-author), including **BRACIS 2026** (Springer LNCS) and the **SBRC 2026 Best Artifact Award**, plus a book chapter/short course at SBSeg 2026 and 5 papers under review (IEEE Access, JISA, AINA 2027). Silver medal at the regional phase of the Maratona SBC de Programação (ICPC in Brazil). 8,600+ GitHub contributions in the past year. Most of my papers ship with a public reproducibility artifact.
 
 ![Publications](https://img.shields.io/badge/Peer__reviewed_publications-20-2ea44f?style=flat-square)
-![ICPC](https://img.shields.io/badge/ICPC-Silver_Medalist-C0C0C0?style=flat-square)
+![ICPC](https://img.shields.io/badge/ICPC_Brazil-Regional_silver_medal-C0C0C0?style=flat-square)
 ![Award](https://img.shields.io/badge/SBRC_2026-Best_Artifact-FFD700?style=flat-square)
 
 ### ✍️ Writing on Overleaf
@@ -21,10 +21,10 @@ Today I'm a software engineer on **OPERA**, **F2AI**'s on-premises enterprise AI
 
 ### 💼 Experience
 
-- **Software Engineer, AI Platform @ [F2AI](https://f2ai.com.br) (F2IT), Oct 2026 to present:** back-end engineer on OPERA, a platform that runs LLMs in production for regulated organizations (one API gateway for self-hosted and cloud models, with routing, governance, compliance, cost tracking and auditing), across its Python AI runtime and its Kubernetes infrastructure. Part of the platform's high-availability re-architecture for on-premises clusters: consolidated the RAG vector search and the runtime's data into the main database, and rebuilt distributed task processing (Celery, RabbitMQ) with event-driven autoscaling (KEDA). I own changes from design to deploy (code, tests, CI quality gates, Kubernetes manifests, staging) through GitHub pull requests with peer review.
+- **Software/AI Engineer @ [F2AI](https://f2ai.com.br) (F2IT), Oct 2026 to present:** back-end engineer on OPERA, a platform that runs LLMs in production for regulated organizations (one API gateway for self-hosted and cloud models, with routing, governance, compliance, cost tracking and auditing), across its Python AI runtime and its Kubernetes infrastructure. Part of the platform's high-availability re-architecture for on-premises clusters: consolidated the RAG vector search and the runtime's data into the main database, and rebuilt distributed task processing (Celery, RabbitMQ) with event-driven autoscaling (KEDA). I own changes from design to deploy (code, tests, CI quality gates, Kubernetes manifests, staging) through GitHub pull requests with peer review.
 - **Pre-Master's AI Security Research Fellow @ USP (Poli-USP/LARC), Jul 2026 to present:** adversarial-AI / GenAI security in a Bradesco project, red team and blue team of LLMs (prompt injection, jailbreaks) and defenses.
-- **Cybersecurity Research Fellow @ RNP (CT-Cibersegurança, Phase 2), Oct 2026 to present:** [AnonShield](https://github.com/AnonShield/anonshield) on CSIRT vulnerability data and a public synthetic vulnerability dataset.
-- **R&D Fellow in AI & Cybersecurity @ ITA (CYBERGUARD), CNPq, Apr to Jul 2026:** co-authored the SBSeg 2026 short course *Inteligência Artificial aplicada à Resposta a Incidentes*, contributing the case studies on ticket anonymization, incident classification, and LLM-assisted response playbooks, each as a notebook that runs without a GPU or API key ([sbseg26-mc1.github.io](https://sbseg26-mc1.github.io/)).
+- **Cybersecurity Research Fellow @ RNP (CT-Cibersegurança, Phase 2), Oct to Dec 2026:** [AnonShield](https://github.com/AnonShield/anonshield) on CSIRT vulnerability data and a public synthetic vulnerability dataset.
+- **R&D Fellow in AI & Cybersecurity @ ITA (CYBERGUARD), CNPq, Apr to Jul 2026:** co-authored the SBSeg 2026 book chapter/short course [*Inteligência Artificial aplicada à Resposta a Incidentes*](https://books-sol.sbc.org.br/index.php/sbc/catalog/view/217/977/2106), contributing the case studies on ticket anonymization, incident classification, and LLM-assisted response playbooks, each as a notebook that runs without a GPU or API key.
 - **Back-end Engineer @ Alice Human (Petrobras, with CeMEAI/USP), Apr 2025 to Jul 2026:** built the Python/FastAPI back-end of a reliability-analysis platform: ETL pipelines and survival-analysis models translated from research R code and verified numerically equivalent, plus the HTML reporting engine and a per-route observability layer (p50/p95/p99); over 16 months, 111k+ lines and 375 merged MRs, became the team code reviewer, and co-managed the dev team (Scrum/Kanban).
 - **R&D Fellow in Cybersecurity @ RNP, Oct to Dec 2025:** an LLM pipeline (GPT-4, DeepSeek, Llama) that turns heterogeneous PDF security reports into structured datasets, and the GPU-accelerated pseudonymization that became AnonShield (92 h to under 10 min); 3 published papers.
 - **Undergraduate R&D Fellow @ UNIPAMPA (Egress@s SAVE), Sep 2024 to Apr 2025:** full-stack alumni-tracking platform (Next.js, React, TypeScript, MongoDB) used to evaluate the CS curriculum; registered with INPI, released under CC BY 4.0, and published at SBIE 2026.
@@ -49,9 +49,9 @@ More reproducibility artifacts: [RAGtrap](https://github.com/CristhianKapelinski
 
 ### 🌐 Software in Production
 
-- **[AnonShield](https://anonshield.org)**: on-premise pseudonymization of vulnerability data for CSIRTs, live with an in-browser demo; Docker Hub image with **4,382 pulls** (Nov 2026) and CI/CD that tests, scans and ships on every push.
-- **[TocaiaCTF](https://tocaiactf.com)**: cybersecurity challenge platform of the Pampa CTF project, with **28 tracks and 240 challenges** in Portuguese, English and Spanish; CI/CD with Playwright tests and deploys with automatic rollback.
-- **[POSCOMP.com.br](https://poscomp.com.br)**: question-based study for Brazil's computing graduate admission exam, with **1,540 official questions**; **106 accounts and 7,696 answers** since Jul 2026; blue-green deploy with health checks.
+- **[AnonShield](https://anonshield.org)**: on-premise pseudonymization of vulnerability data for CSIRTs, live with an in-browser demo; Docker Hub image with **5,900+ pulls** (Dec 2026) and CI/CD that tests, scans and ships on every push.
+- **[TocaiaCTF](https://tocaiactf.com)**: cybersecurity challenge platform of the Pampa CTF project, with **28 tracks and 227 challenges** in Portuguese, English and Spanish; CI/CD with Playwright tests and deploys with automatic rollback.
+- **[POSCOMP.com.br](https://poscomp.com.br)**: question-based study for Brazil's computing graduate admission exam, with **1,540 official questions**; **135 accounts and 7,823 answers** since Jul 2026; blue-green deploy with health checks.
 
 ### 🛠️ Tech Stack
 
@@ -194,8 +194,8 @@ More reproducibility artifacts: [RAGtrap](https://github.com/CristhianKapelinski
 - 🥇 **Best Artifact Award**, SBRC 2026 (best artifact of the entire conference) and **Distinguished Artifact Reviewer**, SBRC 2026
 - 🥈 **Silver Medal**, ICPC/SBC Programming Marathon 2025 (Brazil Regional First Phase); 3rd place RS, Phase Zero
 - 🏆 **1st Place**, SBRC 2026 Hackathon · **2nd Best Paper**, WRSeg/ERRC 2025
-- 🎓 Hackers do Bem (144h, MCTI/SENAI/RNP) · ICT Residency in AI & Data Science (180h, BRISA/Softex) · CS50P (Harvard)
+- 🎓 Hackers do Bem (144h, MCTI/SENAI/RNP) · ICT Residency (180h, BRISA/Softex) · CS50P (Harvard)
 
 ---
 
-📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/cristhiankapelinski/) · [Lattes](http://lattes.cnpq.br/0100277568164430) · [Codeforces](https://codeforces.com/profile/Kapelinsky) · [Email](mailto:cristhianavila.aluno@unipampa.edu.br)
+📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/cristhiankapelinski/) · [Lattes](http://lattes.cnpq.br/0100277568164430) · [Codeforces](https://codeforces.com/profile/Kapelinsky) · [Email](mailto:cristhian@kapelinski.dev)
